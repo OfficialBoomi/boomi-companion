@@ -62,6 +62,14 @@
         "source": "url",
         "url": "https://github.com/OfficialBoomi/bc-apim.git"
       }
+    },
+    {
+      "name": "bc-knowledgehub",
+      "description": "Skills to operate Boomi Knowledge Hub",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/OfficialBoomi/bc-knowledgehub.git"
+      }
     }
   ]
 }
