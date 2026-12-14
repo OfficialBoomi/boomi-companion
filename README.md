@@ -21,6 +21,7 @@ Found a bug or have a feature idea? Email developer-offerings@boomi.com with a c
 | [bc-agentstudio](https://github.com/OfficialBoomi/bc-agentstudio) | Skills to operate Boomi Agentstudio |
 | [bc-connectordev](https://github.com/OfficialBoomi/bc-connectordev) | Create and manage your Boomi custom connectors |
 | [bc-apim](https://github.com/OfficialBoomi/bc-apim) | Skills for Boomi API management |
+| [bc-knowledgehub](https://github.com/OfficialBoomi/bc-knowledgehub) | Skills to operate Boomi Knowledge Hub |
 
 ## Installation
 
@@ -50,6 +51,7 @@ The following underlying skills are also available as standalone packages for us
 | [boomi-api-gateway](https://github.com/OfficialBoomi/boomi-api-gateway) | Skill for managing Boomi API Gateway |
 | [boomi-api-control-plane](https://github.com/OfficialBoomi/boomi-api-control-plane) | Skill for managing Boomi API Control Plane |
 | [boomi-cloud-api-management](https://github.com/OfficialBoomi/boomi-cloud-api-management) | Skill for managing Boomi Cloud API Management |
+| [boomi-knowledgehub](https://github.com/OfficialBoomi/boomi-knowledgehub) | Skill for operating Boomi Knowledge Hub |
 
 
 ## Documentation
